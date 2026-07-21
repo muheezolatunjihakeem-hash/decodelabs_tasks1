@@ -1,0 +1,12 @@
+STUDENT BUDGET TRACKER — SUBMISSION CHECKLIST
+
+[ ] Replace YOUR NAME in README.md
+[ ] Replace YOUR STUDENT ID in README.md
+[ ] Run BudgetTrackerApplication.java
+[ ] Confirm http://localhost:8080 opens
+[ ] Import the Postman collection
+[ ] Capture GET /api/transactions
+[ ] Capture POST /api/transactions showing 201 Created
+[ ] Capture a validation error showing 400 Bad Request
+[ ] Submit the ZIP requested by the trainer
+[ ] Learn how to explain GET, POST, JSON, validation and status codes
